@@ -57,14 +57,14 @@ cd LaberintoMinotauro
 
 2. **Compila el código:**
 ```bash
-g++ -o minotaure MINOTAUREFINAL.cc
+g++ -o minotauro minotauro.cc
 
 ```
 
 
 3. **Ejecuta el juego:**
 ```bash
-./minotaure
+./minotauro
 
 ```
 
