@@ -49,8 +49,8 @@ Para probar el juego en tu máquina local, asegúrate de tener instalado un comp
 
 1. **Clona el repositorio:**
 ```bash
-git clone https://github.com/tu-usuario/LaberintoMinotauro.git
-cd LaberintoMinotauro
+git clone https://github.com/tu-usuario/minotauro-fopr.git
+cd minotauro-fopr
 
 ```
 
