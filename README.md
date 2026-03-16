@@ -1,5 +1,3 @@
-# LaberintoMinotauro
-
 
 # El laberinto del minotauro - Proyecto Académico (FOPR)
 
